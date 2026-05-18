@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <link rel="icon" type="image/svg+xml" href="/logo.png" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>GenAI Mastery Bootcamp | Context Engineering & AI Systems</title>
+  <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+  <nav class="glass" style="position: fixed; top: 1rem; left: 1rem; right: 1rem; z-index: 1000; padding: 0.8rem 2rem; display: flex; justify-content: space-between; align-items: center; border-radius: 50px;">
+    <div style="display: flex; align-items: center; gap: 0.8rem;">
+      <img src="/logo.png" alt="Logo" style="height: 32px; border-radius: 50%;">
+      <span style="font-family: 'Space Grotesk', sans-serif; font-weight: 700; font-size: 1.2rem; letter-spacing: -0.5px;">GENAI <span class="glow-text">MASTERY</span></span>
+    </div>
+    <div style="display: flex; gap: 2rem; font-family: 'Space Grotesk', sans-serif; font-weight: 500; font-size: 0.9rem;">
+      <a href="#curriculum" style="color: var(--text); text-decoration: none;">Curriculum</a>
+      <a href="#tools" style="color: var(--text); text-decoration: none;">Toolbox</a>
+      <a href="#careers" style="color: var(--text); text-decoration: none;">Careers</a>
+    </div>
+    <a href="#" class="btn btn-primary" style="padding: 0.5rem 1.5rem; font-size: 0.8rem;">ENROLL NOW</a>
+  </nav>
+
+  <section class="hero container">
+    <div class="hero-content">
+      <div class="hero-text">
+        <h1>Master the <span class="glow-text">Intelligence Layer</span> of the Future</h1>
+        <p>A competition-grade 7-day intensive bootcamp designed to transform you from an AI user into an AI Architect. Built for creators, developers, and entrepreneurs.</p>
+        <div style="display: flex; gap: 1rem;">
+          <a href="#curriculum" class="btn btn-primary">VIEW CURRICULUM</a>
+          <a href="#" class="btn btn-outline">EXPLORE TOOLS</a>
+        </div>
+      </div>
+      <div class="hero-image">
+        <img src="/banner.png" alt="GenAI Mastery Banner">
+      </div>
+    </div>
+  </section>
+
+  <section id="curriculum" class="curriculum container">
+    <div class="section-header">
+      <span class="day-num" style="font-size: 1rem;">The Roadmap</span>
+      <h2>7 Days of <span class="glow-text">Intensive Learning</span></h2>
+      <p style="color: var(--text-muted); max-width: 700px; margin: 0 auto;">From foundations to autonomous agentic pipelines. Master the full stack of generative intelligence.</p>
+    </div>
+
+    <div class="days-grid">
+      <!-- Day 1 -->
+      <div class="day-card glass" data-day="1">
+        <span class="day-num">Day 1</span>
+        <h3>Foundations of GenAI</h3>
+        <p>De-mystify the black box. Learn the history from Transformers to GPT-4o and the ethics of artificial creativity.</p>
+        <div class="day-tools">
+          <span class="tool-tag">ChatGPT</span>
+          <span class="tool-tag">Gemini</span>
+          <span class="tool-tag">Perplexity</span>
+        </div>
+      </div>
+
+      <!-- Day 2 -->
+      <div class="day-card glass" data-day="2">
+        <span class="day-num">Day 2</span>
+        <h3>Prompt Engineering</h3>
+        <p>The R-T-C-F-C framework. Master few-shot prompting, chain-of-thought logic, and expert persona design.</p>
+        <div class="day-tools">
+          <span class="tool-tag">Claude.ai</span>
+          <span class="tool-tag">PromptPerfect</span>
+        </div>
+      </div>
+
+      <!-- Day 3 -->
+      <div class="day-card glass" data-day="3" style="border-color: var(--violet); background: rgba(139, 92, 246, 0.05);">
+        <span class="day-num" style="color: var(--violet);">Flagship Day 3</span>
+        <h3>Context Engineering</h3>
+        <p>Architecture over prompts. Master RAG, tokenization, and source-grounded memory systems.</p>
+        <div class="day-tools">
+          <span class="tool-tag">NotebookLM</span>
+          <span class="tool-tag">RAG Flow</span>
+        </div>
+      </div>
+
+      <!-- Day 4 -->
+      <div class="day-card glass" data-day="4">
+        <span class="day-num">Day 4</span>
+        <h3>The AI Ecosystem</h3>
+        <p>Navigating the 2025 landscape. Compare the Big 4 models and build your personal AI tool-stack.</p>
+        <div class="day-tools">
+          <span class="tool-tag">Hugging Face</span>
+          <span class="tool-tag">Groq</span>
+          <span class="tool-tag">OpenRouter</span>
+        </div>
+      </div>
+
+      <!-- Day 5 -->
+      <div class="day-card glass" data-day="5">
+        <span class="day-num">Day 5</span>
+        <h3>Automation & Agents</h3>
+        <p>Build autonomous workers. Master n8n, Flowise, and multi-agent orchestration loops.</p>
+        <div class="day-tools">
+          <span class="tool-tag">n8n</span>
+          <span class="tool-tag">Flowise</span>
+          <span class="tool-tag">Tavily</span>
+        </div>
+      </div>
+
+      <!-- Day 6 -->
+      <div class="day-card glass" data-day="6">
+        <span class="day-num">Day 6</span>
+        <h3>Building Real Projects</h3>
+        <p>The Lab Day. Build AI Resume Builders, Tutors, and Content Creation Suites from scratch.</p>
+        <div class="day-tools">
+          <span class="tool-tag">Canva AI</span>
+          <span class="tool-tag">Gamma</span>
+        </div>
+      </div>
+
+      <!-- Day 7 -->
+      <div class="day-card glass" data-day="7" style="border-color: var(--emerald); background: rgba(16, 185, 129, 0.05);">
+        <span class="day-num" style="color: var(--emerald);">Day 7</span>
+        <h3>Future & Capstone</h3>
+        <p>AGI, career roadmaps, and monetization. Final project presentations and certification ceremony.</p>
+        <div class="day-tools">
+          <span class="tool-tag">Career Map</span>
+          <span class="tool-tag">Monetization</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="features" class="container" style="padding: 6rem 0;">
+    <div class="section-header">
+      <h2>Program <span class="glow-text">Special Features</span></h2>
+      <p style="color: var(--text-muted);">More than just a course—a complete growth ecosystem.</p>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 2rem;">
+      <div class="glass" style="padding: 2rem; border-left: 4px solid var(--cyan);">
+        <h4 style="margin-bottom: 1rem;">Gamification</h4>
+        <p style="font-size: 0.9rem; color: var(--text-muted);">Earn XP, unlock badges (Explorer → Builder → Architect → Visionary), and top the leaderboard.</p>
+      </div>
+      <div class="glass" style="padding: 2rem; border-left: 4px solid var(--violet);">
+        <h4 style="margin-bottom: 1rem;">90-Min Hackathon</h4>
+        <p style="font-size: 0.9rem; color: var(--text-muted);">A high-stakes team challenge to solve real-world problems using your new AI stack.</p>
+      </div>
+      <div class="glass" style="padding: 2rem; border-left: 4px solid var(--emerald);">
+        <h4 style="margin-bottom: 1rem;">Certification</h4>
+        <p style="font-size: 0.9rem; color: var(--text-muted);">Get a verified digital badge and certificate recognized by top AI industry platforms.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="careers" class="container" style="padding: 6rem 0; background: radial-gradient(circle at bottom left, rgba(0, 245, 255, 0.05), transparent 40%);">
+    <div class="section-header">
+      <h2>AI <span class="glow-text">Career Roadmap</span></h2>
+      <p style="color: var(--text-muted);">Your path from beginner to AI Systems Director.</p>
+    </div>
+    <div class="glass" style="padding: 3rem; position: relative;">
+      <div style="display: flex; justify-content: space-between; position: relative; z-index: 1;">
+        <div style="text-align: center; width: 30%;">
+          <div style="width: 20px; height: 20px; background: var(--cyan); border-radius: 50%; margin: 0 auto 1rem; box-shadow: var(--glow-cyan);"></div>
+          <h4>Level 1</h4>
+          <p style="font-size: 0.8rem; color: var(--cyan);">Content Creator</p>
+          <p style="font-size: 0.75rem; color: var(--text-muted);">$40k - $70k</p>
+        </div>
+        <div style="text-align: center; width: 30%;">
+          <div style="width: 20px; height: 20px; background: var(--violet); border-radius: 50%; margin: 0 auto 1rem; box-shadow: var(--glow-violet);"></div>
+          <h4>Level 2</h4>
+          <p style="font-size: 0.8rem; color: var(--violet);">Context Architect</p>
+          <p style="font-size: 0.75rem; color: var(--text-muted);">$80k - $130k</p>
+        </div>
+        <div style="text-align: center; width: 30%;">
+          <div style="width: 20px; height: 20px; background: var(--emerald); border-radius: 50%; margin: 0 auto 1rem; box-shadow: 0 0 20px var(--emerald);"></div>
+          <h4>Level 3</h4>
+          <p style="font-size: 0.8rem; color: var(--emerald);">AI Strategy Head</p>
+          <p style="font-size: 0.75rem; color: var(--text-muted);">$150k - $300k+</p>
+        </div>
+      </div>
+      <div style="position: absolute; top: 3.6rem; left: 15%; right: 15%; height: 2px; background: rgba(255, 255, 255, 0.1); z-index: 0;"></div>
+    </div>
+  </section>
+
+  <section id="tools" class="tools-section">
+    <div class="container">
+      <div class="section-header">
+        <h2>The <span class="glow-text">Tool Galaxy</span></h2>
+        <p style="color: var(--text-muted);">Access our curated database of 50+ high-performance AI tools.</p>
+      </div>
+      <div class="tool-grid">
+        <div class="tool-item glass">
+          <img src="https://img.icons8.com/color/96/chatgpt.png" alt="ChatGPT">
+          <h4>ChatGPT</h4>
+          <span class="tool-tag">Reasoning</span>
+        </div>
+        <div class="tool-item glass">
+          <img src="https://img.icons8.com/color/96/google-logo.png" alt="Gemini">
+          <h4>Gemini</h4>
+          <span class="tool-tag">Context</span>
+        </div>
+        <div class="tool-item glass">
+          <img src="https://img.icons8.com/color/96/artificial-intelligence.png" alt="Claude">
+          <h4>Claude</h4>
+          <span class="tool-tag">Writing</span>
+        </div>
+        <div class="tool-item glass">
+          <img src="https://img.icons8.com/fluency/96/search.png" alt="Perplexity">
+          <h4>Perplexity</h4>
+          <span class="tool-tag">Research</span>
+        </div>
+        <div class="tool-item glass">
+          <img src="https://img.icons8.com/color/96/workflow.png" alt="n8n">
+          <h4>n8n</h4>
+          <span class="tool-tag">Agents</span>
+        </div>
+        <div class="tool-item glass">
+          <img src="https://img.icons8.com/color/96/canva.png" alt="Canva">
+          <h4>Canva AI</h4>
+          <span class="tool-tag">Design</span>
+        </div>
+        <div class="tool-item glass">
+          <img src="https://img.icons8.com/fluency/96/code.png" alt="Cursor">
+          <h4>Cursor</h4>
+          <span class="tool-tag">Coding</span>
+        </div>
+        <div class="tool-item glass">
+          <img src="https://img.icons8.com/color/96/presentation.png" alt="Gamma">
+          <h4>Gamma</h4>
+          <span class="tool-tag">Content</span>
+        </div>
+        <div class="tool-item glass">
+          <img src="https://img.icons8.com/color/96/microphone.png" alt="ElevenLabs">
+          <h4>ElevenLabs</h4>
+          <span class="tool-tag">Audio</span>
+        </div>
+        <div class="tool-item glass">
+          <img src="https://img.icons8.com/color/96/group.png" alt="Flowise">
+          <h4>Flowise</h4>
+          <span class="tool-tag">RAG</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="register" class="container" style="padding: 8rem 0; text-align: center;">
+    <div class="glass" style="padding: 4rem; background: linear-gradient(rgba(139, 92, 246, 0.1), rgba(0, 245, 255, 0.1)); border: 1px solid var(--cyan);">
+      <h2 style="font-size: 3.5rem; margin-bottom: 1.5rem;">Join the <span class="glow-text">Intelligence Layer</span></h2>
+      <p style="color: var(--text-muted); font-size: 1.2rem; max-width: 600px; margin: 0 auto 2.5rem;">Secure your spot in the next 7-day intensive. Limited to 50 participants per cohort.</p>
+      <form style="display: flex; gap: 1rem; max-width: 500px; margin: 0 auto;">
+        <input type="email" placeholder="Enter your email" style="flex: 1; padding: 1rem; border-radius: 0.5rem; border: 1px solid rgba(255, 255, 255, 0.1); background: var(--surface); color: white;">
+        <button type="submit" class="btn btn-primary">GET ACCESS</button>
+      </form>
+    </div>
+  </section>
+
+  <footer class="container">
+    <div class="social-links">
+      <a href="#">𝕏</a>
+      <a href="#">in</a>
+      <a href="#">( )</a>
+    </div>
+    <p style="color: var(--text-muted); font-size: 0.9rem;">&copy; 2026 GenAI Mastery Bootcamp. All Rights Reserved. Built for the Intelligence Layer.</p>
+  </footer>
+
+  <!-- Day Detail Modal -->
+  <div id="dayModal" class="modal" style="display: none; position: fixed; z-index: 2000; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.8); backdrop-filter: blur(8px);">
+    <div class="modal-content glass" style="margin: 5% auto; padding: 3rem; width: 80%; max-width: 800px; position: relative; max-height: 85vh; overflow-y: auto;">
+      <span class="close" style="position: absolute; top: 1.5rem; right: 2rem; font-size: 2rem; cursor: pointer; color: var(--text-muted);">&times;</span>
+      <div id="modalBody">
+        <!-- Content injected via JS -->
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="/main.js"></script>
+</body>
+</html>
